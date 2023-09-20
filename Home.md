@@ -28,6 +28,12 @@ brew install jq
 
 # Install command line interface for Symfony.
 brew install symfony-cli/tap/symfony-cli
+
+# Install Tesseract with OCR models ("languages").
+brew install tesseract-lang
+ln -siv script/Fraktur.traineddata $HOMEBREW_PREFIX/share/tessdata
+ln -siv script/Greek.traineddata $HOMEBREW_PREFIX/share/tessdata
+ln -siv script/Latin.traineddata $HOMEBREW_PREFIX/share/tessdata
 ```
 
 #### Run the wikimedia-ocr web application.
