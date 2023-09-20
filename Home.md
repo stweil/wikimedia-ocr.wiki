@@ -36,6 +36,8 @@ brew install symfony-cli/tap/symfony-cli
 symfony server:start
 ```
 
+The wikimedia-ocr is then available on http://127.0.0.1:8000/.
+
 ### Windows
 
 Windows users can use Microsoft's Windows Subsystem for Linux (WSL) to get a Linux environment which runs under Windows. Then the instructions for Linux can be applied.
