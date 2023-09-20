@@ -36,6 +36,20 @@ ln -siv script/Greek.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Latin.traineddata $HOMEBREW_PREFIX/share/tessdata
 ```
 
+For development, run these commands:
+```
+# Install and build for development.
+composer install --dev
+npm run dev
+```
+
+For production, run these commands:
+```
+# Install and build for production.
+composer install
+npm run build
+```
+
 #### Run the wikimedia-ocr web application.
 
 ```
