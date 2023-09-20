@@ -8,11 +8,13 @@ A local installation allows using Open Source OCR without depending on the Wikim
 
 The installation is possible on all major operating systems.
 
-The instructions here install a fork of the official Wikimedia code. That fork adds ''kraken'' with several segmentation and OCR models as additional free OCR engine. It also adds OCR models for OCR of historic prints with Tesseract.
+The instructions here install a fork of the official Wikimedia code. That fork adds _kraken_ with several segmentation and OCR models as additional free OCR engine. It also adds OCR models for OCR of historic prints with the _Tesseract_ OCR engine.
 
 ### Linux
 
-To be written.
+The installation is based on Debian GNU Linux (stable). Similar instructions should also work for Linux Mint, Ubuntu and other similar Linux distributions.
+
+Rest to be written.
 
 ### macOS
 
