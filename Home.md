@@ -1,0 +1,39 @@
+Welcome to the wikimedia-ocr wiki!
+
+This documentation is work in progress and still very incomplete.
+
+## Local installation of wikimedia-ocr
+
+A local installation allows using Open Source OCR without depending on the Wikimedia OCR service, installation of additional OCR languages or models and testing of new software features.
+
+The installation is possible on all major operating systems.
+
+The instructions here install a fork of the official Wikimedia code. That fork adds ''kraken'' with several segmentation and OCR models as additional free OCR engine. It also adds OCR models for OCR of historic prints with Tesseract.
+
+### Linux
+
+To be written.
+
+### macOS
+
+The installation uses Homebrew to get some of the required software packages.
+
+#### Install required packages.
+
+```
+# Install JSON processor.
+brew install jq
+
+# Install command line interface for Symfony.
+brew install symfony-cli/tap/symfony-cli
+```
+
+#### Run the wikimedia-ocr web application.
+
+```
+symfony server:start
+```
+
+### Windows
+
+Windows users can use Microsoft's Windows Subsystem for Linux (WSL) to get a Linux environment which runs under Windows. Then the instructions for Linux can be applied.
