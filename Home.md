@@ -24,6 +24,9 @@ sudo apt install jq
 curl -1sLf 'https://dl.cloudsmith.io/public/symfony/stable/setup.deb.sh' | sudo -E bash
 sudo apt install symfony-cli
 
+# Install graphicsmagick (required for cropping with kraken).
+sudo apt install graphicsmagick
+
 # Install Tesseract with OCR models ("languages").
 sudo apt install tesseract-ocr-all
 (cd /usr/share/tesseract-ocr/5/tessdata/ubma && sudo wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/frak2021_0.905.traineddata)
