@@ -10,6 +10,8 @@ The installation is possible on all major operating systems.
 
 The instructions here install a fork of the official Wikimedia code. That fork adds _kraken_ with several segmentation and OCR models as an additional free OCR engine which works with printed and handwritten documents. It also adds OCR models for OCR of historic prints with the _Tesseract_ OCR engine.
 
+The instructions assume an installation in `$HOME/wikimedia-ocr`, but any other installation directory is possible, too.
+
 ### Linux
 
 The installation is based on Debian GNU Linux (stable). Similar instructions should also work for Linux Mint, Ubuntu and other similar Linux distributions.
@@ -35,12 +37,13 @@ sudo apt install tesseract-ocr-all
 sudo apt install composer npm
 
 # Clone wikimedia-ocr with kraken OCR engine.
-git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git
+git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git $HOME/wikimedia-ocr
 ```
 
 For development, run these commands:
 ```
 # Install and build for development.
+cd $HOME/wikimedia-ocr
 composer install --dev
 npm install
 npm run dev
@@ -49,6 +52,7 @@ npm run dev
 For production, run these commands:
 ```
 # Install and build for production.
+cd $HOME/wikimedia-ocr
 composer install
 npm install
 npm run build
@@ -57,6 +61,7 @@ npm run build
 #### Run the wikimedia-ocr web application.
 
 ```
+cd $HOME/wikimedia-ocr
 symfony server:start
 ```
 
@@ -86,12 +91,13 @@ ln -siv script/Latin.traineddata $HOMEBREW_PREFIX/share/tessdata
 (cd /usr/share/tesseract-ocr/5/tessdata/ubma && sudo wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/frak2021_0.905.traineddata)
 
 # Clone wikimedia-ocr with kraken OCR engine.
-git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git
+git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git $HOME/wikimedia-ocr
 ```
 
 For development, run these commands:
 ```
 # Install and build for development.
+cd $HOME/wikimedia-ocr
 composer install --dev
 npm install
 npm run dev
@@ -100,6 +106,7 @@ npm run dev
 For production, run these commands:
 ```
 # Install and build for production.
+cd $HOME/wikimedia-ocr
 composer install
 npm install
 npm run build
@@ -108,6 +115,7 @@ npm run build
 #### Run the wikimedia-ocr web application.
 
 ```
+cd $HOME/wikimedia-ocr
 symfony server:start
 ```
 
