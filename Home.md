@@ -14,7 +14,50 @@ The instructions here install a fork of the official Wikimedia code. That fork a
 
 The installation is based on Debian GNU Linux (stable). Similar instructions should also work for Linux Mint, Ubuntu and other similar Linux distributions.
 
-Rest to be written.
+#### Install required packages.
+
+```
+# Install JSON processor.
+sudo apt install jq
+
+# Install command line interface for Symfony.
+curl -1sLf 'https://dl.cloudsmith.io/public/symfony/stable/setup.deb.sh' | sudo -E bash
+sudo apt install symfony-cli
+
+# Install Tesseract with OCR models ("languages").
+sudo apt install tesseract-ocr-all
+(cd /usr/share/tesseract-ocr/5/tessdata/ubma && sudo wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/frak2021_0.905.traineddata)
+
+# Install package managers composer for PHP and npm for Node.js.
+sudo apt install composer npm
+
+# Clone wikimedia-ocr with kraken OCR engine.
+git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git
+```
+
+For development, run these commands:
+```
+# Install and build for development.
+composer install --dev
+npm install
+npm run dev
+```
+
+For production, run these commands:
+```
+# Install and build for production.
+composer install
+npm install
+npm run build
+```
+
+#### Run the wikimedia-ocr web application.
+
+```
+symfony server:start
+```
+
+The wikimedia-ocr is then available on http://127.0.0.1:8000/.
 
 ### macOS
 
@@ -34,6 +77,7 @@ brew install tesseract-lang
 ln -siv script/Fraktur.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Greek.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Latin.traineddata $HOMEBREW_PREFIX/share/tessdata
+(cd /usr/share/tesseract-ocr/5/tessdata/ubma && sudo wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/frak2021_0.905.traineddata)
 
 # Clone wikimedia-ocr with kraken OCR engine.
 git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git
@@ -43,6 +87,7 @@ For development, run these commands:
 ```
 # Install and build for development.
 composer install --dev
+npm install
 npm run dev
 ```
 
@@ -50,6 +95,7 @@ For production, run these commands:
 ```
 # Install and build for production.
 composer install
+npm install
 npm run build
 ```
 
