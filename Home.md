@@ -75,6 +75,9 @@ brew install jq
 # Install command line interface for Symfony.
 brew install symfony-cli/tap/symfony-cli
 
+# Install graphicsmagick (required for cropping with kraken).
+brew install graphicsmagick
+
 # Install Tesseract with OCR models ("languages").
 brew install tesseract-lang
 ln -siv script/Fraktur.traineddata $HOMEBREW_PREFIX/share/tessdata
