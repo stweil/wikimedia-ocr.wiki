@@ -34,6 +34,9 @@ brew install tesseract-lang
 ln -siv script/Fraktur.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Greek.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Latin.traineddata $HOMEBREW_PREFIX/share/tessdata
+
+# Clone wikimedia-ocr with kraken OCR engine.
+git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git
 ```
 
 For development, run these commands:
