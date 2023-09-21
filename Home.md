@@ -4,7 +4,7 @@ This documentation is work in progress and still very incomplete.
 
 ## Local installation of wikimedia-ocr
 
-A local installation allows using Open Source OCR without depending on the Wikimedia OCR service, installation of additional OCR languages or models and testing of new software features.
+A local installation allows using Open Source OCR without depending on the Wikimedia OCR service. In addition it allows more OCR languages or models and testing of new software features.
 
 The installation is possible on all major operating systems.
 
