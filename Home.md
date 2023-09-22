@@ -31,6 +31,7 @@ sudo apt install graphicsmagick
 
 # Install Tesseract with OCR models ("languages").
 sudo apt install tesseract-ocr-all
+sudo mkdir -p /usr/share/tesseract-ocr/5/tessdata/ubma
 (cd /usr/share/tesseract-ocr/5/tessdata/ubma && sudo wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/frak2021_0.905.traineddata)
 
 # Install package managers composer for PHP and npm for Node.js.
@@ -88,6 +89,7 @@ brew install tesseract-lang
 ln -siv script/Fraktur.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Greek.traineddata $HOMEBREW_PREFIX/share/tessdata
 ln -siv script/Latin.traineddata $HOMEBREW_PREFIX/share/tessdata
+sudo mkdir -p /usr/share/tesseract-ocr/5/tessdata/ubma
 (cd /usr/share/tesseract-ocr/5/tessdata/ubma && sudo wget https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/frak2021/tessdata_fast/frak2021_0.905.traineddata)
 
 # Clone wikimedia-ocr with kraken OCR engine.
