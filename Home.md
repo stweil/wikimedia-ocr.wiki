@@ -39,6 +39,13 @@ sudo apt install composer npm
 
 # Clone wikimedia-ocr with kraken OCR engine.
 git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git $HOME/wikimedia-ocr
+
+# Install kraken in a virtual Python environment.
+sudo apt install python3-venv
+cd $HOME/wikimedia-ocr
+python3 -m venv ../venv
+source ../venv/bin/activate
+pip install -U pip setuptools kraken
 ```
 
 For development, run these commands:
@@ -94,6 +101,12 @@ sudo mkdir -p /usr/share/tesseract-ocr/5/tessdata/ubma
 
 # Clone wikimedia-ocr with kraken OCR engine.
 git clone --branch kraken https://github.com/stweil/wikimedia-ocr.git $HOME/wikimedia-ocr
+
+# Install kraken in a virtual Python environment.
+cd $HOME/wikimedia-ocr
+python3 -m venv ../venv
+source ../venv/bin/activate
+pip install -U pip setuptools kraken
 ```
 
 For development, run these commands:
